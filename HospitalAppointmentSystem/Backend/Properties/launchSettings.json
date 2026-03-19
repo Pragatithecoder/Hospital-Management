@@ -1,0 +1,12 @@
+{
+  "profiles": {
+    "HospitalAppointmentSystem": {
+      "commandName": "Project",
+      "launchBrowser": true,
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      },
+      "applicationUrl": "https://localhost:56298;http://localhost:56299"
+    }
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Hospital Appointment Booking System",
+  "description": "A full-stack hospital management system for patients to book appointments and admins to manage doctors.",
+  "requestFramePermissions": []
+}

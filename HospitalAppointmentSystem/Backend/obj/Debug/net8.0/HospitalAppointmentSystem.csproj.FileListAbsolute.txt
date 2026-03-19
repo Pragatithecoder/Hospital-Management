@@ -1,0 +1,278 @@
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\appsettings.json
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\HospitalAppointmentSystem.staticwebassets.endpoints.json
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\HospitalAppointmentSystem.exe
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\HospitalAppointmentSystem.deps.json
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\HospitalAppointmentSystem.runtimeconfig.json
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\HospitalAppointmentSystem.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\HospitalAppointmentSystem.pdb
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\Azure.Core.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\Azure.Identity.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\Humanizer.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\Mono.TextTemplating.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\System.CodeDom.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\System.Composition.Convention.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\System.Composition.Hosting.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\System.Composition.Runtime.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\System.Composition.TypedParts.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\System.Drawing.Common.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\System.Memory.Data.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\System.Runtime.Caching.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\System.Security.Permissions.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\System.Windows.Extensions.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\obj\Debug\net8.0\HospitalAppointmentSystem.csproj.AssemblyReference.cache
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\obj\Debug\net8.0\HospitalAppointmentSystem.GeneratedMSBuildEditorConfig.editorconfig
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\obj\Debug\net8.0\HospitalAppointmentSystem.AssemblyInfoInputs.cache
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\obj\Debug\net8.0\HospitalAppointmentSystem.AssemblyInfo.cs
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\obj\Debug\net8.0\HospitalAppointmentSystem.csproj.CoreCompileInputs.cache
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\obj\Debug\net8.0\HospitalAppointmentSystem.MvcApplicationPartsAssemblyInfo.cs
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\obj\Debug\net8.0\HospitalAppointmentSystem.MvcApplicationPartsAssemblyInfo.cache
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\obj\Debug\net8.0\scopedcss\bundle\HospitalAppointmentSystem.styles.css
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\obj\Debug\net8.0\staticwebassets.build.json
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\obj\Debug\net8.0\staticwebassets.development.json
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\obj\Debug\net8.0\Hospital.64A34FAC.Up2Date
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\obj\Debug\net8.0\HospitalAppointmentSystem.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\obj\Debug\net8.0\refint\HospitalAppointmentSystem.dll
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\obj\Debug\net8.0\HospitalAppointmentSystem.pdb
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\obj\Debug\net8.0\HospitalAppointmentSystem.genruntimeconfig.cache
+D:\LJ\Sem 5\ppp\HospitalAppointmentSystem\Backend\obj\Debug\net8.0\ref\HospitalAppointmentSystem.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\appsettings.json
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\HospitalAppointmentSystem.staticwebassets.endpoints.json
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\HospitalAppointmentSystem.exe
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\HospitalAppointmentSystem.deps.json
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\HospitalAppointmentSystem.runtimeconfig.json
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\HospitalAppointmentSystem.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\HospitalAppointmentSystem.pdb
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\Azure.Core.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\Azure.Identity.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\Humanizer.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\Mono.TextTemplating.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\System.CodeDom.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\System.Composition.Convention.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\System.Composition.Hosting.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\System.Composition.Runtime.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\System.Composition.TypedParts.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\System.Drawing.Common.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\System.Memory.Data.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\System.Runtime.Caching.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\System.Security.Permissions.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\System.Windows.Extensions.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\obj\Debug\net8.0\HospitalAppointmentSystem.csproj.AssemblyReference.cache
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\obj\Debug\net8.0\HospitalAppointmentSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\obj\Debug\net8.0\HospitalAppointmentSystem.AssemblyInfoInputs.cache
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\obj\Debug\net8.0\HospitalAppointmentSystem.AssemblyInfo.cs
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\obj\Debug\net8.0\HospitalAppointmentSystem.csproj.CoreCompileInputs.cache
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\obj\Debug\net8.0\HospitalAppointmentSystem.MvcApplicationPartsAssemblyInfo.cs
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\obj\Debug\net8.0\HospitalAppointmentSystem.MvcApplicationPartsAssemblyInfo.cache
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\obj\Debug\net8.0\scopedcss\bundle\HospitalAppointmentSystem.styles.css
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\obj\Debug\net8.0\staticwebassets.build.json
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\obj\Debug\net8.0\staticwebassets.development.json
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\obj\Debug\net8.0\Hospital.64A34FAC.Up2Date
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\obj\Debug\net8.0\HospitalAppointmentSystem.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\obj\Debug\net8.0\refint\HospitalAppointmentSystem.dll
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\obj\Debug\net8.0\HospitalAppointmentSystem.pdb
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\obj\Debug\net8.0\HospitalAppointmentSystem.genruntimeconfig.cache
+C:\LJ\Sem 5\Individual Project .Net\Individual\pragatiproject\HospitalAppointmentSystem\Backend\obj\Debug\net8.0\ref\HospitalAppointmentSystem.dll
